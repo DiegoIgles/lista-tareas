@@ -1,0 +1,140 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg: #0e0e11;
+    --card: #16161c;
+    --border: #23232b;
+    --text: #eaeaf0;
+    --muted: #9a9aa3;
+    --accent: #ff3f81;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+.container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero {
+    margin-bottom: 40px;
+}
+
+.perfil {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--border);
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 2.3rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: #ffffff;
+}
+
+/* Detalle visual sutil */
+h1::after {
+    content: "";
+    display: block;
+    width: 32px;
+    height: 2px;
+    background-color: var(--accent);
+    margin: 12px auto 0;
+}
+
+.subtitle {
+    font-size: 1rem;
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+/* =========================
+   CONTENT
+========================= */
+.content {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.content p {
+    font-size: 0.95rem;
+    color: #cfcfd6;
+}
+
+/* =========================
+   CTA BUTTON
+========================= */
+.cta {
+    margin-bottom: 50px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 22px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--accent);
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background-color: var(--accent);
+    color: var(--bg);
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.footer p {
+    font-size: 0.8rem;
+    color: var(--muted);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 480px) {
+    .container {
+        padding: 40px 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
